@@ -14,7 +14,7 @@
     "express": "^4.22.3",
     "joi": "^17.13.9",
     "jsonwebtoken": "^8.5.1",
-    "mongoose": "^6.13.14",
+    "mongoose": "^9.13.4",
     "mysql2": "^2.3.3"
   }
 }
